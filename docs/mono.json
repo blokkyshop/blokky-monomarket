@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:59:44Z",
+  "updatedAt": "2026-12-12T09:24:36Z",
   "total": 99,
   "data": [
     {
@@ -529,11 +529,11 @@
       "price": 1545,
       "old_price": null,
       "availability": true,
-      "stock": 47,
+      "stock": 46,
       "warehouses": [
         {
           "id": "1",
-          "stock": 47
+          "stock": 46
         }
       ],
       "warranty_type": "no",
@@ -619,11 +619,11 @@
       "price": 1095,
       "old_price": null,
       "availability": true,
-      "stock": 158,
+      "stock": 156,
       "warehouses": [
         {
           "id": "1",
-          "stock": 158
+          "stock": 156
         }
       ],
       "warranty_type": "no",
@@ -709,11 +709,11 @@
       "price": 280,
       "old_price": null,
       "availability": true,
-      "stock": 165,
+      "stock": 163,
       "warehouses": [
         {
           "id": "1",
-          "stock": 165
+          "stock": 163
         }
       ],
       "warranty_type": "no",
@@ -727,11 +727,11 @@
       "price": 1495,
       "old_price": null,
       "availability": true,
-      "stock": 40,
+      "stock": 39,
       "warehouses": [
         {
           "id": "1",
-          "stock": 40
+          "stock": 39
         }
       ],
       "warranty_type": "no",
@@ -817,11 +817,11 @@
       "price": 2970,
       "old_price": null,
       "availability": true,
-      "stock": 7,
+      "stock": 6,
       "warehouses": [
         {
           "id": "1",
-          "stock": 7
+          "stock": 6
         }
       ],
       "warranty_type": "no",
@@ -853,11 +853,11 @@
       "price": 1575,
       "old_price": null,
       "availability": true,
-      "stock": 90,
+      "stock": 89,
       "warehouses": [
         {
           "id": "1",
-          "stock": 90
+          "stock": 89
         }
       ],
       "warranty_type": "no",
@@ -889,11 +889,11 @@
       "price": 1895,
       "old_price": null,
       "availability": true,
-      "stock": 55,
+      "stock": 54,
       "warehouses": [
         {
           "id": "1",
-          "stock": 55
+          "stock": 54
         }
       ],
       "warranty_type": "no",
