@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T23:21:43Z",
+  "updatedAt": "2026-12-15T16:59:36Z",
   "total": 94,
   "data": [
     {
@@ -799,11 +799,11 @@
       "price": 1575,
       "old_price": null,
       "availability": true,
-      "stock": 81,
+      "stock": 80,
       "warehouses": [
         {
           "id": "1",
-          "stock": 81
+          "stock": 80
         }
       ],
       "warranty_type": "no",
