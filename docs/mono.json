@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T01:48:51Z",
-  "total": 91,
+  "updatedAt": "2026-12-20T07:55:45Z",
+  "total": 89,
   "data": [
     {
       "code": "11805",
@@ -79,11 +79,11 @@
       "price": 925,
       "old_price": null,
       "availability": true,
-      "stock": 15,
+      "stock": 14,
       "warehouses": [
         {
           "id": "1",
-          "stock": 15
+          "stock": 14
         }
       ],
       "warranty_type": "no",
@@ -381,24 +381,6 @@
       "manufacture": null
     },
     {
-      "code": "10202",
-      "price": 2890,
-      "old_price": null,
-      "availability": true,
-      "stock": 26,
-      "warehouses": [
-        {
-          "id": "1",
-          "stock": 26
-        }
-      ],
-      "warranty_type": "no",
-      "warranty_period": 0,
-      "max_pay_in_parts": 7,
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "10204",
       "price": 1760,
       "old_price": null,
@@ -475,11 +457,11 @@
       "price": 1545,
       "old_price": null,
       "availability": true,
-      "stock": 41,
+      "stock": 40,
       "warehouses": [
         {
           "id": "1",
-          "stock": 41
+          "stock": 40
         }
       ],
       "warranty_type": "no",
@@ -493,11 +475,11 @@
       "price": 1490,
       "old_price": null,
       "availability": true,
-      "stock": 17,
+      "stock": 15,
       "warehouses": [
         {
           "id": "1",
-          "stock": 17
+          "stock": 15
         }
       ],
       "warranty_type": "no",
@@ -565,11 +547,11 @@
       "price": 1095,
       "old_price": null,
       "availability": true,
-      "stock": 141,
+      "stock": 139,
       "warehouses": [
         {
           "id": "1",
-          "stock": 141
+          "stock": 139
         }
       ],
       "warranty_type": "no",
@@ -673,11 +655,11 @@
       "price": 1495,
       "old_price": null,
       "availability": true,
-      "stock": 35,
+      "stock": 33,
       "warehouses": [
         {
           "id": "1",
-          "stock": 35
+          "stock": 33
         }
       ],
       "warranty_type": "no",
@@ -763,11 +745,11 @@
       "price": 1575,
       "old_price": null,
       "availability": true,
-      "stock": 78,
+      "stock": 76,
       "warehouses": [
         {
           "id": "1",
-          "stock": 78
+          "stock": 76
         }
       ],
       "warranty_type": "no",
@@ -781,11 +763,11 @@
       "price": 1895,
       "old_price": 1985,
       "availability": true,
-      "stock": 47,
+      "stock": 46,
       "warehouses": [
         {
           "id": "1",
-          "stock": 47
+          "stock": 46
         }
       ],
       "warranty_type": "no",
@@ -1015,11 +997,11 @@
       "price": 1916,
       "old_price": null,
       "availability": true,
-      "stock": 13,
+      "stock": 12,
       "warehouses": [
         {
           "id": "1",
-          "stock": 13
+          "stock": 12
         }
       ],
       "warranty_type": "no",
@@ -1213,11 +1195,11 @@
       "price": 1899,
       "old_price": 2150,
       "availability": true,
-      "stock": 17,
+      "stock": 16,
       "warehouses": [
         {
           "id": "1",
-          "stock": 17
+          "stock": 16
         }
       ],
       "warranty_type": "no",
@@ -1236,24 +1218,6 @@
         {
           "id": "1",
           "stock": 2
-        }
-      ],
-      "warranty_type": "no",
-      "warranty_period": 0,
-      "max_pay_in_parts": 7,
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "96202",
-      "price": 1425,
-      "old_price": null,
-      "availability": true,
-      "stock": 13,
-      "warehouses": [
-        {
-          "id": "1",
-          "stock": 13
         }
       ],
       "warranty_type": "no",
@@ -1303,11 +1267,11 @@
       "price": 1475,
       "old_price": null,
       "availability": true,
-      "stock": 27,
+      "stock": 26,
       "warehouses": [
         {
           "id": "1",
-          "stock": 27
+          "stock": 26
         }
       ],
       "warranty_type": "no",
