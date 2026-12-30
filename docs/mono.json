@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:09:18Z",
+  "updatedAt": "2026-12-30T15:31:06Z",
   "total": 72,
   "data": [
     {
@@ -598,14 +598,14 @@
     },
     {
       "code": "10213",
-      "price": 1895,
-      "old_price": 1985,
+      "price": 1985,
+      "old_price": null,
       "availability": true,
-      "stock": 18,
+      "stock": 15,
       "warehouses": [
         {
           "id": "1",
-          "stock": 18
+          "stock": 15
         }
       ],
       "warranty_type": "no",
